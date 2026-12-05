@@ -1,1 +1,1 @@
-{"provider":"DeepL","sourceRows":62,"sourceErrors":[],"translatedRows":70,"requests":1,"requestedUtf16":990,"stopped":"","generatedAt":"2026-12-04T21:01:56Z"}
+{"provider":"DeepL","sourceRows":42,"sourceErrors":["github: HTTPError"],"translatedRows":70,"requests":0,"requestedUtf16":0,"stopped":"","generatedAt":"2026-12-05T08:07:30Z"}
