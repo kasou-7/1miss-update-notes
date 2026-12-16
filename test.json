@@ -1,4 +1,1 @@
-{
-  "payload": "{\"app\":\"1miss\",\"channel\":\"test\",\"version\":\"0.5.2\",\"notes\":[\"新增应用内检查更新、签名验证及下载进度。\"],\"assets\":{}}",
-  "signature": "6V4bAoQNkZBWKaAAAgc8gmZ+2WieH61b6Z7U69wGHHwS1L4J2vay+jkp8rsN+gHvX0vL2Vy6zJNiTQYy/Q1ICA=="
-}
+{"payload":"{\"app\":\"1miss\",\"channel\":\"test\",\"version\":\"0.5.3\",\"notes\":[\"修复切换绑定玩家时文字重叠。\",\"新增播放资源手动清理及缓存上限设置。\",\"安卓端调整横屏回放的音频延迟输入框。\"],\"assets\":{\"windows\":{\"url\":\"https://github.com/kasou-7/1miss-update-notes/releases/download/v0.5.3-test.1/1miss-0.5.3-setup.exe\",\"bytes\":12298752,\"sha256\":\"97d652ea569eb180b116f12658f103d0ddf47c71de4f34748dd4c991b5024aab\"},\"android\":{\"url\":\"https://github.com/kasou-7/1miss-update-notes/releases/download/v0.5.3-test.1/1miss-0.5.3.apk\",\"bytes\":34143243,\"sha256\":\"b358447a4a9ee8deb04acd2ada84b9eb084fa02e93a5c00cb21295583e8fa3dd\"}}}","signature":"CxIT2PLk9N5SBuCe1DZH3KUz1iSOUBRq/uS/v5/4wfjgJqrbRmuSEy3TRB1VbaVkQrcYZRlUa7AfNG/F5P9vAQ=="}
